@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* apply this style to the elemet if either ::afterthe element itself
+ has the class dasrk or the element is nested inside(a descendant of) 
+ somethiong that has the class dark */
